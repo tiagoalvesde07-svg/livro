@@ -1,0 +1,17 @@
+{
+  "name": "nossa-historia",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo \"Static site ready in public/\""
+  },
+  "dependencies": {
+    "@netlify/database": "^2.0.4",
+    "@netlify/functions": "^6.2.0"
+  },
+  "devDependencies": {
+    "netlify-cli": "^27.23.1"
+  }
+}
